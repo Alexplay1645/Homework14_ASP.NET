@@ -1,0 +1,12 @@
+﻿@model Homework14_ASP.NET.Models.TaskItem
+<form asp-action="Create">
+    <div>
+        <label>Title</label>
+        <input asp-for="Title" />
+    </div>
+    <div>
+        <label>Description</label>
+        <textarea asp-for="Description"></textarea>
+    </div>
+    <button type="submit">Save</button>
+</form>
